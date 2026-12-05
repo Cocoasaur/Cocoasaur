@@ -139,9 +139,11 @@ jobs:
           plugin_activity: yes
           plugin_activity_limit: 5
           plugin_activity_timestamps: yes
-          # This repository has a force-push event whose before/after commits
+          # python-essentials-2 has a force-push event whose before/after commits
           # have no common ancestor, which the activity plugin cannot compare.
-          plugin_activity_skipped: Cocoasaur/python-essentials-2
+          # Quarto has pushed commits not linked to a GitHub account (null
+          # author), which crashes the activity plugin.
+          plugin_activity_skipped: Cocoasaur/python-essentials-2, Cocoasaur/Quarto
           output_action: none
           plugins_errors_fatal: yes
 
