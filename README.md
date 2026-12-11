@@ -1,23 +1,10 @@
-<div align="center">
-
-# Cocoasaur
-
-**Computer Science Student · Linux Enthusiast**
-
-Curious about technology, committed to meaningful problem-solving, and always learning.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/john-jessienel-arquesola-96231735b)
-[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/24706411)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arquesola.jl)
-
-</div>
-
 ---
+
+## About me
 
 <table width="100%">
   <tr>
     <td>
-      <h2>About me</h2>
       <p>I'm a Computer Science student from the Philippines driven by curiosity and a hands-on approach to development.</p>
       <p>Rather than chasing broad real-world issues, I code to solve the specific daily challenges I face, using my curiosity to explore the full range of possibilities behind every problem. I no longer just focus on creating standard solutions I build because I truly love the craft.</p>
     </td>
