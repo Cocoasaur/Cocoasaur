@@ -132,6 +132,9 @@ jobs:
           plugins_errors_fatal: yes
 
       - uses: gh-metrics/metrics@4bec7bde733c1dd3c5139ce2146d94a34ae62096
+        # Temporary: a Dec 11 force-push left a push event the plugin cannot compare.
+        # Remove after Dec 25, 2026, when it passes the plugin's 14-day window.
+        continue-on-error: true
         with:
           token: ${{ env.METRICS_TOKEN }}
           filename: metrics.plugin.activity.svg
